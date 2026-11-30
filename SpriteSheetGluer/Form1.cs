@@ -1,5 +1,5 @@
 namespace SpriteSheetGluer
-//Jeśli ktoś to będzie kiedyś czytał to niech wie, że poniższy kod był robiony na odpierdol, byle by działało. 
+//Jeśli ktoś to będzie kiedyś czytał to niech wie, że poniższy kod był robiony na odwal, byle by działało. 
 //Pół jest moje, pół wygenerowane przez ChataGPT. Pomysł jak to ma działać jest za to w 100% mój.
 //Pozdrawiam Berniusz
 {
